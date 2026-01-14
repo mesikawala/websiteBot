@@ -63,6 +63,7 @@ function sendMessage() {
       }, MIN_TYPING_TIME);
     })
     .catch((err) => {
+      hideTyping();
       addmessage("Server error. Coba lagi.", false);
       console.error(err);
     })
