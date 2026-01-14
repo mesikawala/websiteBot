@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Bot Assistant</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+</head>
+
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="bot-avatar">🤖</div>
+            <div class="bot-info">
+                <h2>Chat Bot Assistant</h2>
+                <div class="bot-status">
+                    <span class="status-dot"></span>
+                    <span>Online</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message">
+                <h3>👋 Selamat Datang!</h3>
+                <p>Halo! Saya adalah chat bot assistant. Silakan kirim pesan untuk memulai percakapan.</p>
+                <div class="quick-actions">
+                    <button class="quick-action-btn" onclick="sendQuickMessage('Halo!')">👋 Halo!</button>
+                    <button class="quick-action-btn" onclick="sendQuickMessage('Apa yang bisa kamu lakukan?')">❓
+                        Bantuan</button>
+                    <button class="quick-action-btn" onclick="sendQuickMessage('Informasi')">ℹ️ Informasi</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+                <input type="text" class="chat-input" id="messageInput" placeholder="Ketik pesan Anda di sini...">
+                <button class="send-button" id="sendButton">
+                    ➤
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/JS/script.js"></script>
+</body>
+
+</html>
