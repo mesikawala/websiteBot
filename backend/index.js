@@ -1,7 +1,7 @@
 require("dotenv").config();
 const express = require("express");
 const path = require("path");
-const { downloadVideo } = require("./downloader");
+const { downloadVideo } = require("./downloader/downloader");
 
 const app = express();
 app.use(express.json());
@@ -28,7 +28,7 @@ app.post("/chat", async (req, res) => {
 
     if (result.success) {
       return res.json({
-        reply: `video "${result.title}" berhasil di download! klik link ini untuk mengunduh: <a href="$result.downloadLink>"${result.title}</a>`,
+        reply: `video "${result.title}" berhasil di download! klik link ini untuk mengunduh: <a href="${result.downloadLink}">${result.title}</a>`,
       });
     } else {
       return res.status(500).json({ reply: result.message });
